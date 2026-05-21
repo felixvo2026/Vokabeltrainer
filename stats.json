@@ -1,0 +1,350 @@
+{
+    "hund": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "scnell": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "haus": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "wohnung": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "schule": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "universität": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "stadt": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "dorf": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "park": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "bahnhof": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "flughafen": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "krankenhaus": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "restaurant": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "supermarkt": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "bibliothek": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "hotel": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "kirche": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "katze": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "vogel": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "pferd": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "kuh": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "schaf": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "huhn": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "fisch": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "maus": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "bär": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "löwe": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "tiger": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "affe": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "elefant": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "schlange": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "schnell": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "gehen": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "kommen": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "sehen": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "hören": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "sprechen": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "lesen": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "schreiben": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "lernen": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "machen": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "spielen": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "schlafen": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "essen": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "trinken": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "laufen": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "fahren": {
+        "correct": 0,
+        "wrong": 0
+    },
+    "freund": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "familie": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "mann": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "frau": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "kind": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "lehrer": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "arzt": {
+        "correct": 0,
+        "wrong": 1
+    },
+    "polizist": {
+        "correct": 0,
+        "wrong": 1
+    },
+    "nachbar": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "kollege": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "onkel": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "tante": {
+        "correct": 0,
+        "wrong": 1
+    },
+    "bruder": {
+        "correct": 0,
+        "wrong": 1
+    },
+    "schwester": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "großmutter": {
+        "correct": 0,
+        "wrong": 1
+    },
+    "großvater": {
+        "correct": 0,
+        "wrong": 1
+    },
+    "trainer": {
+        "correct": 0,
+        "wrong": 1
+    },
+    "fahrer": {
+        "correct": 0,
+        "wrong": 1
+    },
+    "besucher": {
+        "correct": 0,
+        "wrong": 1
+    },
+    "tourist": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "ziege": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "hase": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "frosch": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "krabbe": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "wal": {
+        "correct": 0,
+        "wrong": 1
+    },
+    "delfin": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "pinguin": {
+        "correct": 0,
+        "wrong": 1
+    },
+    "eule": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "adler": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "fuchs": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "wolf": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "krokodil": {
+        "correct": 0,
+        "wrong": 1
+    },
+    "känguru": {
+        "correct": 0,
+        "wrong": 1
+    },
+    "nilpferd": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "zebra": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "giraffe": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "papagei": {
+        "correct": 0,
+        "wrong": 1
+    },
+    "spinne": {
+        "correct": 0,
+        "wrong": 1
+    },
+    "biene": {
+        "correct": 1,
+        "wrong": 0
+    },
+    "schmetterling": {
+        "correct": 1,
+        "wrong": 0
+    }
+}
